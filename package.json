@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check:all": "node scripts/validate-pr.mjs"
+    "check:all": "node scripts/validate-pr.mjs",
+    "preinstall": "node preinstall.js"
   },
-  "dependencies": {
-  }
+  "dependencies": {}
 }
